@@ -1,0 +1,37 @@
+{
+  "challenge_module": "Palomar.Challenge",
+  "solution_module": "Palomar.Solution",
+  "theorem_names": [
+    "UnboundedMagneticCalderon3DChallenge.unbounded_magnetic_calderon_log_stability_3d",
+    "UnboundedMagneticCalderon3DChallenge.unbounded_magnetic_calderon_nonvacuous_witness_3d",
+    "UnboundedMagneticCalderon3DChallenge.unbounded_magnetic_step_zero_alessandrini_3d"
+  ],
+  "definition_names": [
+    "UnboundedMagneticCalderon3DChallenge.R3",
+    "UnboundedMagneticCalderon3DChallenge.\u03bcB",
+    "UnboundedMagneticCalderon3DChallenge.pd",
+    "UnboundedMagneticCalderon3DChallenge.IsTestIn",
+    "UnboundedMagneticCalderon3DChallenge.IsTest",
+    "UnboundedMagneticCalderon3DChallenge.HasWeakGradIn",
+    "UnboundedMagneticCalderon3DChallenge.qDist",
+    "UnboundedMagneticCalderon3DChallenge.slobNorm",
+    "UnboundedMagneticCalderon3DChallenge.IsH1B",
+    "UnboundedMagneticCalderon3DChallenge.IsH10B",
+    "UnboundedMagneticCalderon3DChallenge.magIntegrand",
+    "UnboundedMagneticCalderon3DChallenge.magForm",
+    "UnboundedMagneticCalderon3DChallenge.IsMagSolB",
+    "UnboundedMagneticCalderon3DChallenge.h1NormB",
+    "UnboundedMagneticCalderon3DChallenge.SameTraceB",
+    "UnboundedMagneticCalderon3DChallenge.MagDataErrLe",
+    "UnboundedMagneticCalderon3DChallenge.HabMagClass",
+    "UnboundedMagneticCalderon3DChallenge.curlHm1Sq",
+    "UnboundedMagneticCalderon3DChallenge.qHm1Sq",
+    "UnboundedMagneticCalderon3DChallenge.stepZeroIntegrand"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
