@@ -1,10 +1,10 @@
-# 3D Unbounded Real Magnetic Calderón Problem: Logarithmic Stability in Haberman's `W^{s,3}` Class (Lean 4.36.0)
+# 3D Magnetic Calderón Problem: Logarithmic Stability with Small Real Unbounded `W^{s,3}` (`1/3 < s < 1`) Potentials (Lean 4.36.0)
 
-Standalone, axiom-clean, 296-module Lean 4.36.0 + Mathlib formalization establishing **unconditional logarithmic stability (Theorem A)** for the 3D magnetic Schrödinger Calderón inverse boundary value problem
+Standalone, axiom-clean, 296-module Lean 4.36.0 + Mathlib formalization establishing **full-data logarithmic stability (Theorem A)** for the 3D magnetic Schrödinger Calderón inverse boundary value problem
 ```text
 L_{A,q} u = -(∇ + i A)² u + q u = 0   in B = ball(0, 1) ⊂ ℝ³,
 ```
-for **unbounded real magnetic potentials** `A ∈ W^{s,3}(ℝ³; ℝ³)` (`1/3 < s < 1`, small Slobodeckij norm `≤ ε₀(s)`) and **distributional electric potentials** `q = g₀ + ∑ⱼ ∂ⱼ gⱼ ∈ W^{-1+t,3}(ℝ³; ℂ)` (`0 < t < 1`, density norm `≤ M`):
+for **small real possibly unbounded magnetic potentials** `A ∈ W^{s,3}(ℝ³; ℝ³)` (`1/3 < s < 1`, small Slobodeckij norm `≤ ε₀(s)`) and **distributional electric potentials** `q = g₀ + ∑ⱼ ∂ⱼ gⱼ ∈ W^{-1+t,3}(ℝ³; ℂ)` (`0 < t < 1`, density norm `≤ M`). This is a quantitative stability counterpart of Haberman (2018, *IMRN*, `arXiv:1512.01580`) on a narrower class (real `A` with `1/3 < s < 1` rather than complex `A` with all `s > 0`, and `q ∈ W^{-1+t,3}` rather than `W^{-1,3}`):
 
 1. **`unbounded_magnetic_calderon_log_stability_3d` (Theorem A):** For every `1/3 < s < 1`, there exists `ε₀ = ε₀(s) > 0` such that for every `0 < t < 1` and `1 ≤ M`, there exist `C, δ₀, θ₁, θ₂ > 0` (`δ₀ < 1`, depending only on `s, t, M`) such that weak DtN pairing proximity `MagDataErrLe ... δ` (`0 < δ ≤ δ₀`) implies simultaneous logarithmic stability:
    - `‖curl(A₁ - A₂)‖_{Ḣ⁻¹(ℝ³)} ≤ C (log(1/δ))^{-θ₁}`
